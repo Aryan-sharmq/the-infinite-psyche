@@ -1,0 +1,12 @@
+{
+  "name": "psyche-api",
+  "version": "1.0.0",
+  "description": "Psyche v25 personality engine, served as an API.",
+  "main": "psyche-api.js",
+  "scripts": {
+    "start": "node psyche-api.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
